@@ -1,0 +1,1 @@
+# Zadanie210526-AMiD
